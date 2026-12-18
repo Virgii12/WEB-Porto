@@ -184,7 +184,7 @@
   <main id="mainContent" class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-14">
 
     <!-- ===================================================================
-         PAGE 1: BIO SUMMARY (Asymmetric Editorial Split + Bento Story)
+         PAGE 1: BIO SUMMARY (Asymmetric Editorial Split + Bento Story + Video)
          =================================================================== -->
     <section id="page-bio-summary" class="portfolio-page space-y-8" data-page-title="Bio Summary">
       <!-- Split Hero Card -->
@@ -224,6 +224,14 @@
                 class="px-5 py-2.5 rounded-xl bg-tealbrand hover:bg-tealbrand-dark text-white text-sm font-semibold shadow-xs transition"
               >
                 Lihat Pengalaman Kerja →
+              </button>
+              <button
+                type="button"
+                onclick="document.getElementById('video-perkenalan').scrollIntoView({ behavior: 'smooth', block: 'center' })"
+                class="px-5 py-2.5 rounded-xl bg-coral-light hover:bg-coral text-coral hover:text-white border border-coral/30 text-sm font-semibold transition inline-flex items-center gap-1.5"
+              >
+                <span>▶</span>
+                <span>Video Perkenalan</span>
               </button>
               <button
                 type="button"
@@ -270,7 +278,7 @@
 
           <div class="space-y-4 text-[15px] text-slate-700 leading-[1.8]">
             <p>
-              Saya merupakan mahasiswa S1 Manajemen Resort dan Leisure, Universitas Pendidikan Indonesia angkatan 2025, dengan ketertarikan pada pariwisata, event management, hospitality, dan pengembangan destinasi. Saya aktif terlibat dalam kegiatan kampus, volunteering, dan kepanitiaan, yang membantu saya mengembangkan kemampuan komunikasi, kepemimpinan, kerja sama tim, serta adaptasi. Saya senang mengeksplorasi hal baru, terus belajar, dan berkembang melalui setiap pengalaman.
+              Saya merupakan mahasiswi angkatan 2025 Program Studi S1 Manajemen Resort dan Leisure, Universitas Pendidikan Indonesia. Saat ini, saya aktif dalam berbagai kegiatan akademik maupun non-akademik yang berfokus pada pengembangan kepariwisataan, tata kelola destinasi, dan pelayanan hospitality.
             </p>
             <p>
               Melalui berbagai pengalaman kepanitiaan, olahraga kompetitif, dan kegiatan kreatif, saya terus mengembangkan kemampuan komunikasi, kepemimpinan, kerja sama tim, serta manajemen waktu yang efektif dalam menghadapi berbagai dinamika lapangan.
@@ -308,6 +316,49 @@
               <li class="flex items-center gap-2"><span class="text-coral font-bold">✦</span> Pengembangan Sport &amp; Adventure Tourism</li>
             </ul>
           </div>
+        </div>
+      </div>
+
+      <!-- Video Perkenalan Card (YouTube Embed) -->
+      <div id="video-perkenalan" class="bg-white border border-sand-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-coral-light text-coral flex items-center justify-center font-bold text-sm">02</span>
+            <div>
+              <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Video Perkenalan</h2>
+              <p class="text-xs sm:text-sm text-slate-500">
+                Perjalanan singkat seputar studi, bola basket, kepanitiaan event, kepemimpinan organisasi, dan public speaking.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.youtube.com/watch?v=raJwwVkcfHk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sand-100 hover:bg-tealbrand-light text-slate-700 hover:text-tealbrand border border-sand-200 text-xs font-semibold transition"
+          >
+            <span>Tonton di YouTube</span>
+            <span>↗</span>
+          </a>
+        </div>
+
+        <!-- Responsive 16:9 YouTube Player -->
+        <div class="overflow-hidden rounded-2xl bg-slate-900 aspect-video shadow-inner border border-sand-200/80">
+          <iframe
+            src="https://www.youtube.com/embed/raJwwVkcfHk?rel=0"
+            title="Video Perkenalan — Delfi Debora Septiaoki"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+          <span>Sport • Leadership • Communication</span>
+          <span>Durasi 03:20 • Channel Delfi Debora</span>
         </div>
       </div>
     </section>
@@ -371,7 +422,7 @@
       <div class="bg-white border border-sand-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-8">
         <div>
           <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-5">
-            Top 5 Prestasi &amp; Penghargaan
+            Prestasi &amp; Penghargaan
           </h2>
           <div class="space-y-3.5 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
             <div class="p-4 rounded-2xl bg-sand-50 border border-sand-200/80 flex gap-3.5 items-start">
@@ -418,7 +469,7 @@
             <!-- p1.jpeg -->
             <button
               type="button"
-              onclick="openLightbox('Piagam Penghargaan Atlet Kejurda Divisi I Jawa Barat 2023', 'PERBASI Pengprov Jawa Barat • Kontingen Kabupaten Garut (Cirebon, Nov 2023)', 'p1.jpeg')"
+              onclick="openLightbox('Piagam Penghargaan Atlet Kejurda Divisi I Jawa Barat 2023', 'PERBASI Pengprov Jawa Barat • Kontingen Kabupaten Garut (Cirebon, Nov 2023)', this.querySelector('img').currentSrc || 'p1.jpeg')"
               class="group text-left bg-sand-50 border border-sand-200 rounded-2xl p-3 hover:shadow-md hover:border-tealbrand/40 transition focus:outline-none"
             >
               <div class="relative overflow-hidden rounded-xl bg-white aspect-[4/3] mb-3">
@@ -439,7 +490,7 @@
             <!-- p2.jpeg -->
             <button
               type="button"
-              onclick="openLightbox('Juara 1 Favorita Preanger Basketball League (PBL) 2024', 'Kategori Umur 18 Putri • SOR R.A.A Adiwijaya, Garut (30 Juni – 10 Juli 2024)', 'p2.jpeg')"
+              onclick="openLightbox('Juara 1 Favorita Preanger Basketball League (PBL) 2024', 'Kategori Umur 18 Putri • SOR R.A.A Adiwijaya, Garut (30 Juni – 10 Juli 2024)', this.querySelector('img').currentSrc || 'p2.jpeg')"
               class="group text-left bg-sand-50 border border-sand-200 rounded-2xl p-3 hover:shadow-md hover:border-tealbrand/40 transition focus:outline-none"
             >
               <div class="relative overflow-hidden rounded-xl bg-white aspect-[4/3] mb-3">
@@ -460,7 +511,7 @@
             <!-- p3.jpeg -->
             <button
               type="button"
-              onclick="openLightbox('2nd Winner Locomotive Cup Vol. 2 Summer Time 2023', 'Championship Basketball • Locomotive Basketball & PERBASI Garut', 'p3.jpeg')"
+              onclick="openLightbox('2nd Winner Locomotive Cup Vol. 2 Summer Time 2023', 'Championship Basketball • Locomotive Basketball & PERBASI Garut', this.querySelector('img').currentSrc || 'p3.jpeg')"
               class="group text-left bg-sand-50 border border-sand-200 rounded-2xl p-3 hover:shadow-md hover:border-tealbrand/40 transition focus:outline-none"
             >
               <div class="relative overflow-hidden rounded-xl bg-white aspect-[4/3] mb-3">
@@ -481,7 +532,7 @@
             <!-- p4.jpeg -->
             <button
               type="button"
-              onclick="openLightbox('Juara 3 BKG Cup Basketball Vol. 2 2024', 'Pemain SMAN 15 Garut A • PERBASI Kab. Garut (1 Desember 2024)', 'p4.jpeg')"
+              onclick="openLightbox('Juara 3 BKG Cup Basketball Vol. 2 2024', 'Pemain SMAN 15 Garut A • PERBASI Kab. Garut (1 Desember 2024)', this.querySelector('img').currentSrc || 'p4.jpeg')"
               class="group text-left bg-sand-50 border border-sand-200 rounded-2xl p-3 hover:shadow-md hover:border-tealbrand/40 transition focus:outline-none"
             >
               <div class="relative overflow-hidden rounded-xl bg-white aspect-[4/3] mb-3">
@@ -502,7 +553,7 @@
             <!-- p5.jpeg -->
             <button
               type="button"
-              onclick="openLightbox('Juara 1 LIGAR Exhibition Basketball 2025', 'Tim Basket SMAN 5 Garut (28–29 Januari 2025)', 'p5.jpeg')"
+              onclick="openLightbox('Juara 1 LIGAR Exhibition Basketball 2025', 'Tim Basket SMAN 5 Garut (28–29 Januari 2025)', this.querySelector('img').currentSrc || 'p5.jpeg')"
               class="group sm:col-span-2 lg:col-span-2 text-left bg-sand-50 border border-sand-200 rounded-2xl p-3 hover:shadow-md hover:border-tealbrand/40 transition focus:outline-none"
             >
               <div class="relative overflow-hidden rounded-xl bg-white aspect-[4/3] sm:aspect-[16/9] mb-3">
@@ -866,15 +917,15 @@
           <div class="absolute top-0 left-0 bottom-0 w-1.5 bg-coral"></div>
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">
-              Campus Activities &amp; Volunteer Experience 
+              Anggota Aktif &amp; Panitia Kegiatan
             </h3>
             <span class="text-xs font-bold bg-coral-light text-coral px-3 py-1 rounded-full">
               2025 – Sekarang
             </span>
           </div>
           <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
-            <li>Aktif berpartisipasi dalam kegiatan volunteer dan berbagai acara kampus.</li>
-            <li>Terlibat dalam kegiatan kampus serta berkontribusi dalam mendukung kelancaran pelaksanaan acara.</li>
+            <li>Berpartisipasi aktif dalam program kerja kemahasiswaan, diskusi kepariwisataan, dan kegiatan pengabdian masyarakat.</li>
+            <li>Berkolaborasi dalam divisi acara dan hubungan masyarakat untuk menyukseskan seminar dan kegiatan kampus.</li>
           </ul>
         </div>
 
@@ -1018,6 +1069,7 @@
             <h3 class="font-display font-bold text-lg text-slate-900">Tools &amp; Software</h3>
           </div>
           <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-2 bg-sand-50 border border-sand-200 text-slate-800 text-xs sm:text-sm font-medium rounded-xl">Google Workspace</span>
             <span class="px-3.5 py-2 bg-sand-50 border border-sand-200 text-slate-800 text-xs sm:text-sm font-medium rounded-xl">Microsoft Office (Word, Excel, PPT)</span>
             <span class="px-3.5 py-2 bg-sand-50 border border-sand-200 text-slate-800 text-xs sm:text-sm font-medium rounded-xl">Canva Design</span>
             <span class="px-3.5 py-2 bg-sand-50 border border-sand-200 text-slate-800 text-xs sm:text-sm font-medium rounded-xl">CapCut / Video Editing</span>
